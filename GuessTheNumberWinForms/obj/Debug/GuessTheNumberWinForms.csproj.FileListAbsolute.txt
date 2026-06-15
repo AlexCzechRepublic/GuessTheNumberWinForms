@@ -1,0 +1,11 @@
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\bin\Debug\GuessTheNumberWinForms.exe.config
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\bin\Debug\GuessTheNumberWinForms.exe
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\bin\Debug\GuessTheNumberWinForms.pdb
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.csproj.AssemblyReference.cache
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.Form1.resources
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.Properties.Resources.resources
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.csproj.GenerateResource.cache
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.exe
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.pdb
+C:\Users\Alex1\Desktop\GitHub\GuessTheNumberWinForms\GuessTheNumberWinForms\obj\Debug\GuessTheNumberWinForms.exe.config

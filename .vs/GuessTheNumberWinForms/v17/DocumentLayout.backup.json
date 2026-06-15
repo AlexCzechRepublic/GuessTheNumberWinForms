@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alex1\\Desktop\\GitHub\\GuessTheNumberWinForms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61BC8D40-C99E-49AB-A440-22F10E14FE35}|GuessTheNumberWinForms\\GuessTheNumberWinForms.csproj|c:\\users\\alex1\\desktop\\github\\guessthenumberwinforms\\guessthenumberwinforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BC8D40-C99E-49AB-A440-22F10E14FE35}|GuessTheNumberWinForms\\GuessTheNumberWinForms.csproj|solutionrelative:guessthenumberwinforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BC8D40-C99E-49AB-A440-22F10E14FE35}|GuessTheNumberWinForms\\GuessTheNumberWinForms.csproj|c:\\users\\alex1\\desktop\\github\\guessthenumberwinforms\\guessthenumberwinforms\\guessinggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61BC8D40-C99E-49AB-A440-22F10E14FE35}|GuessTheNumberWinForms\\GuessTheNumberWinForms.csproj|solutionrelative:guessthenumberwinforms\\guessinggame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61BC8D40-C99E-49AB-A440-22F10E14FE35}|GuessTheNumberWinForms\\GuessTheNumberWinForms.csproj|c:\\users\\alex1\\desktop\\github\\guessthenumberwinforms\\guessthenumberwinforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{61BC8D40-C99E-49AB-A440-22F10E14FE35}|GuessTheNumberWinForms\\GuessTheNumberWinForms.csproj|solutionrelative:guessthenumberwinforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Alex1\\Desktop\\GitHub\\GuessTheNumberWinForms\\GuessTheNumberWinForms\\Form1.cs",
+              "RelativeDocumentMoniker": "GuessTheNumberWinForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alex1\\Desktop\\GitHub\\GuessTheNumberWinForms\\GuessTheNumberWinForms\\Form1.cs",
+              "RelativeToolTip": "GuessTheNumberWinForms\\Form1.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAFkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T15:02:15.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GuessingGame.cs",
+              "DocumentMoniker": "C:\\Users\\Alex1\\Desktop\\GitHub\\GuessTheNumberWinForms\\GuessTheNumberWinForms\\GuessingGame.cs",
+              "RelativeDocumentMoniker": "GuessTheNumberWinForms\\GuessingGame.cs",
+              "ToolTip": "C:\\Users\\Alex1\\Desktop\\GitHub\\GuessTheNumberWinForms\\GuessTheNumberWinForms\\GuessingGame.cs",
+              "RelativeToolTip": "GuessTheNumberWinForms\\GuessingGame.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:58:52.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [N\u00E1vrh]",
+              "DocumentMoniker": "C:\\Users\\Alex1\\Desktop\\GitHub\\GuessTheNumberWinForms\\GuessTheNumberWinForms\\Form1.cs",
+              "RelativeDocumentMoniker": "GuessTheNumberWinForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alex1\\Desktop\\GitHub\\GuessTheNumberWinForms\\GuessTheNumberWinForms\\Form1.cs [N\u00E1vrh]",
+              "RelativeToolTip": "GuessTheNumberWinForms\\Form1.cs [N\u00E1vrh]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T14:58:36.721Z",
+              "EditorCaption": " [N\u00E1vrh]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
